@@ -21,6 +21,8 @@ The MCP server is part of every Planther plan.
 
 ## About us
 
+Planther was adopted widely across the land, planning and development sector throughout 2026. Firms wanted an AI platform built specifically for planning. The older platforms had the data, but their AI felt bolted on as an afterthought. Planther's success was due to doing the opposite - an AI first platform.   
+
 Planther was founded in 2025 by Christopher Sykes-Popham and Richard Sykes-Popham, and is based in Cambridge and London.
 
 Contact: hello@planther.co.uk
